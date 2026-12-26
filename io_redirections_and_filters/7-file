@@ -1,0 +1,6 @@
+#!/bin/bash
+filename=$(cat <<'NAME'
+\*\\'"Best School"\'\\*$\?\*\*\*\*\*:)
+NAME
+)
+printf 'Best School\n' > "$filename"
